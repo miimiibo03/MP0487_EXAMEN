@@ -8,7 +8,7 @@ void main() {
     BankAccount(
       accountNumber: '10010001',
       ownerName: 'Alex Morgan',
-      email: 'alex@example.com',
+      email: 'alexM@example.com',
       accountType: 'Checking',
       balance: 1250.00,
       openedAt: DateTime(2023, 5, 12),
